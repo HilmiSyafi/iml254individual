@@ -1,0 +1,1157 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+
+<title>My Personal Website - My Education</title>
+
+<meta http-equiv="Content-Type"
+content="text/html; charset=UTF-8" />
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0" />
+
+<style type="text/css">
+
+/* ================================= */
+/* GENERAL SETTINGS */
+/* ================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFFFFF;
+    color: #21152A;
+    font-family: "Glacial Indifference", Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* ================================= */
+/* NAVIGATION BAR - STANDARDIZED */
+/* ================================= */
+
+.navigation {
+    width: 100%;
+    height: auto;
+    padding: 15px 0;
+}
+
+.navigation td {
+    text-align: right;
+    vertical-align: middle;
+    padding: 15px 25px;
+}
+
+.navigation a {
+    display: inline-block;
+    background-color: #B895D2;
+    color: #21152A;
+    text-decoration: none;
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 17px;
+    padding: 12px 18px;
+    margin: 4px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.navigation a:hover {
+    background-color: #A85ED5;
+    color: #FFFFFF;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 12px rgba(104,57,128,0.2);
+}
+
+.navigation .active {
+    background-color: #A85ED5;
+    color: #FFFFFF;
+}
+
+/* ================================= */
+/* BANNER - STANDARDIZED */
+/* ================================= */
+
+.banner {
+    width: 100%;
+    height: 280px;
+    background-color: #B895D2;
+}
+
+.banner td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+/* ================================= */
+/* MY JOURNEY INTRODUCTION */
+/* ================================= */
+
+.journey-intro {
+    width: 82%;
+    margin: 55px auto 30px auto;
+    border-spacing: 0;
+}
+
+.journey-intro td {
+    background: linear-gradient(135deg, #F8F0FC, #E3C9F5);
+    border: 2px solid #E3C9F5;
+    border-radius: 28px;
+    padding: 25px 35px;
+    box-shadow: 0 7px 18px rgba(100,50,120,0.09);
+    transition: all 0.35s ease;
+}
+
+.journey-intro td:hover {
+    transform: translateY(-6px);
+    border-color: #B895D2;
+    box-shadow: 0 12px 25px rgba(100,50,120,0.16);
+}
+
+.journey-intro h2 {
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 35px;
+    color: #75418F;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.journey-intro h2:after {
+    content: " ♡";
+    color: #A85ED5;
+}
+
+.journey-intro p {
+    font-family: "Glacial Indifference", Arial, sans-serif;
+    font-size: 20px;
+    line-height: 1.7;
+    color: #493452;
+    margin-bottom: 0;
+}
+
+/* ================================= */
+/* GRADUATION CAP */
+/* ================================= */
+
+.graduation-cap {
+    text-align: left;
+    font-size: 55px;
+    position: relative;
+    padding: 15px;
+    width: 65px;
+    transition: all 0.35s ease;
+    transform-origin: center;
+}
+
+.graduation-cap:hover {
+    transform: translateY(-8px) rotate(-10deg) scale(1.12);
+    filter: drop-shadow(0 7px 6px rgba(104,57,128,0.25));
+}
+
+/* ================================= */
+/* EDUCATION TIMELINE */
+/* ================================= */
+
+.education-timeline {
+    width: 90%;
+    margin: 0 auto 60px auto;
+    border-collapse: separate;
+    border-spacing: 0 35px;
+    position: relative;
+}
+
+.education-timeline td {
+    vertical-align: middle;
+}
+
+/* TIMELINE LINE */
+
+.education-timeline:before {
+    content: "";
+    position: absolute;
+    left: 3.5%;
+    top: 105px;
+    bottom: -60px;
+    width: 2px;
+    background: linear-gradient(
+        to bottom,
+        #B895D2,
+        #75418F,
+        #B895D2
+    );
+}
+
+/* TIMELINE MARKER */
+
+.timeline-marker {
+    width: 12%;
+    height: 230px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+/* TIMELINE CIRCLE */
+
+.timeline-circle {
+    display: inline-block;
+    width: 55px;
+    height: 55px;
+    background: linear-gradient(145deg, #21152A, #75418F);
+    border: 12px solid #B895D2;
+    border-radius: 50%;
+    position: relative;
+    z-index: 2;
+    left: 3.5%;
+    box-shadow: 0 4px 12px rgba(80,40,100,0.15);
+    transition: all 0.35s ease;
+}
+
+.timeline-circle:hover {
+    background-color: #A85ED5;
+    border-color: #DDA9E9;
+    transform: scale(1.2);
+    box-shadow: 0 0 0 8px rgba(184,149,210,0.18);
+}
+
+/* ================================= */
+/* INSTITUTION CARD */
+/* ================================= */
+
+.institution-card {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5%;
+}
+
+/* ================================= */
+/* INSTITUTION NAME BOX */
+/* ================================= */
+
+.institution-name-box {
+    width: 25%;
+    flex: 0 0 25%;
+    min-height: 180px;
+    box-sizing: border-box;
+    padding: 20px;
+
+    background: linear-gradient(145deg, #F8F0FC, #E3C9F5);
+
+    border: 2px solid #E3C9F5;
+    border-radius: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    box-shadow: 0 6px 16px rgba(80,40,100,0.09);
+
+    transition: all 0.35s ease;
+}
+
+.institution-name-box:hover {
+    background: linear-gradient(145deg, #F1E2FA, #DCC0EF);
+    border-color: #A85ED5;
+    transform: translateY(-7px);
+    box-shadow: 0 12px 23px rgba(80,40,100,0.17);
+}
+
+.institution-name-box h3 {
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 19px;
+    line-height: 1.5;
+    margin: 0;
+    color: #493452;
+    transition: all 0.3s ease;
+}
+
+.institution-name-box:hover h3 {
+    color: #75418F;
+}
+
+/* ================================= */
+/* PHOTO CONTAINER */
+/* ================================= */
+
+.institution-image-area {
+    width: 52%;
+    flex: 0 0 52%;
+}
+
+/* INSTITUTION PHOTO */
+
+.institution-photo {
+    width: 100%;
+    height: 180px;
+    padding: 0;
+    box-sizing: border-box;
+
+    background-color: #DDA9E9;
+
+    border: 5px solid #DDA9E9;
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    box-shadow: 0 6px 16px rgba(80,40,100,0.12);
+
+    transition: all 0.35s ease;
+}
+
+.institution-photo:hover {
+    border-color: #A85ED5;
+    transform: translateY(-6px);
+    box-shadow: 0 12px 23px rgba(80,40,100,0.2);
+}
+
+.institution-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 19px;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.institution-photo:hover img {
+    transform: scale(1.09);
+}
+
+/* ================================= */
+/* INSTITUTION INFORMATION BOX */
+/* ================================= */
+
+.institution-info {
+    width: 20%;
+    flex: 0 0 20%;
+    min-height: 180px;
+    padding: 18px;
+
+    box-sizing: border-box;
+
+    background: linear-gradient(145deg, #F8F0FC, #E3C9F5);
+
+    border: 2px solid #E3C9F5;
+    border-radius: 25px;
+
+    text-align: left;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    box-shadow: 0 6px 16px rgba(80,40,100,0.09);
+
+    transition: all 0.35s ease;
+}
+
+.institution-info:hover {
+    background: linear-gradient(145deg, #F1E2FA, #DCC0EF);
+    border-color: #A85ED5;
+    transform: translateY(-7px);
+    box-shadow: 0 12px 23px rgba(80,40,100,0.17);
+}
+
+.institution-info h3 {
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 17px;
+    color: #75418F;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+}
+
+.institution-info p {
+    font-family: "Glacial Indifference", Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #493452;
+    margin: 0;
+}
+
+.institution-info:hover h3 {
+    color: #A85ED5;
+}
+
+/* ================================= */
+/* BACK TO TOP BUTTON - STANDARDIZED */
+/* ================================= */
+
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+
+    width: 42px;
+    height: 42px;
+
+    background-color: #A85ED5;
+    color: #FFFFFF;
+
+    text-align: center;
+    line-height: 42px;
+
+    font-family: Arial, sans-serif;
+    font-size: 23px;
+    font-weight: bold;
+
+    text-decoration: none;
+    border-radius: 25px;
+
+    box-shadow: 0 4px 12px rgba(104,57,128,0.25);
+
+    transition: all 0.3s ease;
+}
+
+#backToTop:hover {
+    width: 145px;
+    background-color: #21152A;
+    transform: translateY(-5px);
+    font-size: 15px;
+}
+
+#backToTop span {
+    display: none;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+#backToTop:hover span {
+    display: inline;
+}
+
+/* ================================= */
+/* FOOTER - STANDARDIZED */
+/* ================================= */
+
+.footer {
+    width: 100%;
+    background-color: #E3C9F5;
+}
+
+.footer td {
+    text-align: center;
+    padding: 12px;
+    font-family: "Glacial Indifference", Arial, sans-serif;
+    font-size: 13px;
+    color: #333333;
+}
+
+/* ================================= */
+/* TABLET RESPONSIVE SETTINGS */
+/* ================================= */
+
+@media screen and (max-width: 900px) {
+
+/* NAVIGATION */
+
+.navigation td {
+    text-align: center;
+    padding: 12px;
+}
+
+.navigation a {
+    font-size: 15px;
+    padding: 10px 14px;
+}
+
+/* BANNER */
+
+.banner {
+    height: 240px;
+}
+
+.banner img {
+    height: 240px;
+}
+
+/* JOURNEY INTRODUCTION */
+
+.journey-intro {
+    width: 90%;
+}
+
+.journey-intro h2 {
+    font-size: 30px;
+}
+
+.journey-intro p {
+    font-size: 18px;
+}
+
+/* EDUCATION TIMELINE */
+
+.education-timeline {
+    width: 95%;
+}
+
+.education-timeline:before {
+    display: none;
+}
+
+.timeline-marker {
+    width: 8%;
+}
+
+.timeline-circle {
+    width: 30px;
+    height: 30px;
+    border-width: 7px;
+}
+
+/* INSTITUTION CARD */
+
+.institution-card {
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.institution-name-box {
+    width: 100%;
+    flex: 0 0 100%;
+    min-height: 100px;
+}
+
+.institution-image-area {
+    width: 55%;
+    flex: 0 0 55%;
+}
+
+.institution-info {
+    width: 42%;
+    flex: 0 0 42%;
+}
+
+}
+
+/* ================================= */
+/* MOBILE RESPONSIVE SETTINGS */
+/* ================================= */
+
+@media screen and (max-width: 600px) {
+
+/* NAVIGATION */
+
+.navigation {
+    width: 100%;
+    height: auto;
+    padding: 10px 0;
+}
+
+.navigation td {
+    text-align: center;
+    padding: 8px 5px;
+}
+
+.navigation a {
+    font-size: 13px;
+    padding: 9px 12px;
+    margin: 3px 2px;
+    border-radius: 20px;
+}
+
+/* BANNER */
+
+.banner {
+    height: auto;
+}
+
+.banner img {
+    width: 100%;
+    height: auto;
+    min-height: 140px;
+    max-height: 220px;
+    object-fit: cover;
+}
+
+/* JOURNEY INTRODUCTION */
+
+.journey-intro {
+    width: 90%;
+    margin: 35px auto 25px auto;
+}
+
+.journey-intro td {
+    padding: 22px;
+    border-radius: 23px;
+}
+
+.journey-intro h2 {
+    font-size: 28px;
+}
+
+.journey-intro p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* GRADUATION CAP */
+
+.graduation-cap {
+    font-size: 43px;
+    padding: 10px;
+    width: 50px;
+}
+
+/* EDUCATION TIMELINE */
+
+.education-timeline {
+    width: 96%;
+    margin-bottom: 40px;
+    border-spacing: 0 25px;
+}
+
+.education-timeline:before {
+    display: none;
+}
+
+.education-timeline tr {
+    vertical-align: top;
+}
+
+.timeline-marker {
+    width: 10%;
+    height: auto;
+    vertical-align: top;
+    padding-top: 25px;
+}
+
+.timeline-circle {
+    width: 20px;
+    height: 20px;
+    border-width: 5px;
+    left: 0;
+}
+
+/* INSTITUTION CARD */
+
+.institution-card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+}
+
+/* INSTITUTION NAME */
+
+.institution-name-box {
+    width: 100%;
+    flex: 0 0 auto;
+    min-height: 90px;
+    padding: 18px;
+    border-radius: 22px;
+}
+
+.institution-name-box h3 {
+    font-size: 18px;
+}
+
+/* INSTITUTION IMAGE */
+
+.institution-image-area {
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.institution-photo {
+    width: 100%;
+    height: 180px;
+    border-radius: 22px;
+}
+
+/* INSTITUTION INFORMATION */
+
+.institution-info {
+    width: 100%;
+    flex: 0 0 auto;
+    min-height: 140px;
+    padding: 20px;
+    border-radius: 22px;
+}
+
+.institution-info h3 {
+    font-size: 17px;
+}
+
+.institution-info p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* BACK TO TOP */
+
+#backToTop {
+    bottom: 15px;
+    right: 15px;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 20px;
+}
+
+/* FOOTER */
+
+.footer {
+    width: 100%;
+}
+
+.footer td {
+    padding: 15px 12px;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+}
+
+/* ================================= */
+/* SMALL MOBILE SETTINGS */
+/* ================================= */
+
+@media screen and (max-width: 380px) {
+
+.navigation a {
+    font-size: 11px;
+    padding: 8px 9px;
+}
+
+.banner img {
+    min-height: 120px;
+    max-height: 180px;
+}
+
+.journey-intro h2 {
+    font-size: 25px;
+}
+
+.journey-intro p {
+    font-size: 15px;
+}
+
+.institution-name-box h3 {
+    font-size: 16px;
+}
+
+.institution-info p {
+    font-size: 13px;
+}
+
+}
+
+/* ================================= */
+/* END OF CSS */
+/* ================================= */
+
+</style>
+
+</head>
+
+<body id="top">
+
+<!-- ================================= -->
+<!-- NAVIGATION BAR -->
+<!-- ================================= -->
+
+<table class="navigation" border="0"
+cellpadding="0" cellspacing="0">
+
+<tr>
+
+<td>
+
+<a href="index.html">Home</a>
+
+<a href="aboutme.html">About Me</a>
+
+<a href="education.html" class="active">My Education</a>
+
+<a href="hobbies.html">Hobby and Interest</a>
+
+<a href="family.html">My Family</a>
+
+<a href="friends.html">My Friends</a>
+
+<a href="gallery.html">Gallery</a>
+
+</td>
+
+</tr>
+
+</table>
+
+<!-- ================================= -->
+<!-- BANNER -->
+<!-- ================================= -->
+
+<table class="banner" border="0"
+cellpadding="0" cellspacing="0">
+
+<tr>
+
+<td>
+
+<img src="banner/education.png"
+alt="Education Banner" />
+
+</td>
+
+</tr>
+
+</table>
+
+<!-- ================================= -->
+<!-- MY JOURNEY INTRODUCTION -->
+<!-- ================================= -->
+
+<table class="journey-intro" border="0"
+cellpadding="10" cellspacing="0">
+
+<tr>
+
+<td>
+
+<h2>My Journey</h2>
+
+<p>My academic journey so far....</p>
+
+</td>
+
+</tr>
+
+</table>
+
+<!-- ================================= -->
+<!-- EDUCATION TIMELINE -->
+<!-- ================================= -->
+
+<table class="education-timeline" border="0"
+cellpadding="0" cellspacing="0">
+
+<!-- GRADUATION CAP -->
+
+<tr>
+
+<td colspan="2">
+
+<div class="graduation-cap">
+
+&#127891;
+
+</div>
+
+</td>
+
+</tr>
+
+<!-- ================================= -->
+<!-- UITM KEDAH -->
+<!-- ================================= -->
+
+<tr>
+
+<td class="timeline-marker">
+
+<span class="timeline-circle"></span>
+
+</td>
+
+<td>
+
+<div class="institution-card">
+
+<div class="institution-name-box">
+
+<h3>
+Universiti Teknologi MARA Cawangan Kedah
+</h3>
+
+</div>
+
+<div class="institution-image-area">
+
+<div class="institution-photo">
+
+<img src="image/uitm.jpg"
+alt="UiTM Kedah" />
+
+</div>
+
+</div>
+
+<div class="institution-info">
+
+<h3>University Life</h3>
+
+<p>
+Currently pursuing my Diploma in Library
+Informatics at Universiti Teknologi MARA
+Cawangan Kedah. Learning about information
+management, library services and developing
+new technical skills.
+</p>
+
+</div>
+
+</div>
+
+</td>
+
+</tr>
+
+<!-- ================================= -->
+<!-- SMK SUNGAI RAMAL -->
+<!-- ================================= -->
+
+<tr>
+
+<td class="timeline-marker">
+
+<span class="timeline-circle"></span>
+
+</td>
+
+<td>
+
+<div class="institution-card">
+
+<div class="institution-name-box">
+
+<h3>
+Sekolah Menengah Kebangsaan Sungai Ramal
+</h3>
+
+</div>
+
+<div class="institution-image-area">
+
+<div class="institution-photo">
+
+<img src="image/smksr.jpg"
+alt="SMK Sungai Ramal" />
+
+</div>
+
+</div>
+
+<div class="institution-info">
+
+<h3>Secondary School</h3>
+
+<p>
+My secondary school journey was filled with
+learning experiences, friendships and
+memorable moments. This was an important
+part of my personal growth and education.
+</p>
+
+</div>
+
+</div>
+
+</td>
+
+</tr>
+
+<!-- ================================= -->
+<!-- SK SERDANG -->
+<!-- ================================= -->
+
+<tr>
+
+<td class="timeline-marker">
+
+<span class="timeline-circle"></span>
+
+</td>
+
+<td>
+
+<div class="institution-card">
+
+<div class="institution-name-box">
+
+<h3>
+Sekolah Kebangsaan Serdang
+</h3>
+
+</div>
+
+<div class="institution-image-area">
+
+<div class="institution-photo">
+
+<img src="image/sks.jpg"
+alt="SK Serdang" />
+
+</div>
+
+</div>
+
+<div class="institution-info">
+
+<h3>Primary School</h3>
+
+<p>
+My early education journey where I developed
+basic knowledge, built friendships and created
+many childhood memories.
+</p>
+
+</div>
+
+</div>
+
+</td>
+
+</tr>
+
+<!-- ================================= -->
+<!-- PRASEKOLAH -->
+<!-- ================================= -->
+
+<tr>
+
+<td class="timeline-marker">
+
+<span class="timeline-circle"></span>
+
+</td>
+
+<td>
+
+<div class="institution-card">
+
+<div class="institution-name-box">
+
+<h3>
+Prasekolah Kebangsaan Serdang
+</h3>
+
+</div>
+
+<div class="institution-image-area">
+
+<div class="institution-photo">
+
+<img src="image/prasekolah.jpeg"
+alt="Prasekolah Kebangsaan Serdang" />
+
+</div>
+
+</div>
+
+<div class="institution-info">
+
+<h3>Preschool</h3>
+
+<p>
+My first step into formal education.
+A place where I started learning basic skills,
+making friends and exploring new things.
+</p>
+
+</div>
+
+</div>
+
+</td>
+
+</tr>
+
+</table>
+
+<!-- ================================= -->
+<!-- BACK TO TOP BUTTON -->
+<!-- ================================= -->
+
+<a href="#top" id="backToTop"
+title="Back to Top">
+
+&#8593;
+<span>Back to Top</span>
+
+</a>
+
+<!-- ================================= -->
+<!-- FOOTER -->
+<!-- ================================= -->
+
+<table class="footer" border="0"
+cellpadding="12" cellspacing="0">
+
+<tr>
+
+<td>
+
+For educational purposes only as part of IML254.
+&nbsp; | &nbsp;
+Best viewed using Google Chrome, Firefox or Microsoft Edge.
+&nbsp; | &nbsp;
+Resolution: 1366 x 768
+&nbsp; | &nbsp;
+Last Updated: 28 November 2026
+&nbsp; | &nbsp;
+Copyright &#169; 2026 Hilmi.
+
+</td>
+
+</tr>
+
+</table>
+
+<!-- ================================= -->
+<!-- BACK TO TOP JAVASCRIPT -->
+<!-- ================================= -->
+
+<script type="text/javascript">
+//<![CDATA[
+
+window.onscroll = function() {
+
+    showBackToTop();
+
+};
+
+function showBackToTop() {
+
+    var button = document.getElementById("backToTop");
+
+    if (document.documentElement.scrollTop > 200 ||
+        document.body.scrollTop > 200) {
+
+        button.style.display = "block";
+
+    } else {
+
+        button.style.display = "none";
+
+    }
+
+}
+
+//]]>
+
+</script>
+
+</body>
+
+</html>

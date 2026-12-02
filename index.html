@@ -1,0 +1,1329 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+
+<title>My Personal Website - Home</title>
+
+<meta http-equiv="Content-Type"
+content="text/html; charset=UTF-8" />
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0" />
+
+<style type="text/css">
+
+/* ================================= */
+/* GENERAL SETTINGS */
+/* ================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFFFFF;
+    color: #21152A;
+    font-family: "Glacial Indifference", Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+table {
+    border-collapse: separate;
+}
+
+/* ================================= */
+/* NAVIGATION BAR */
+/* ================================= */
+
+.navigation {
+    width: 100%;
+    height: auto;
+    padding: 15px 0;
+}
+
+.navigation td {
+    text-align: right;
+    vertical-align: middle;
+    padding: 15px 25px;
+}
+
+.navigation a {
+    display: inline-block;
+    background-color: #B895D2;
+    color: #21152A;
+    text-decoration: none;
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 17px;
+    padding: 12px 18px;
+    margin: 4px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.navigation a:hover {
+    background-color: #A85ED5;
+    color: #FFFFFF;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 12px rgba(104,57,128,0.2);
+}
+
+.navigation .active {
+    background-color: #A85ED5;
+    color: #FFFFFF;
+}
+
+/* ================================= */
+/* PHOTO SLIDESHOW */
+/* ================================= */
+
+.banner {
+    position: relative;
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+    background-color: #B895D2;
+}
+
+/* SLIDE IMAGES */
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: opacity 1s ease;
+}
+
+.slide.active {
+    opacity: 1;
+    visibility: visible;
+    z-index: 1;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* TEXT OVERLAY */
+
+.slide-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(33,21,42,0.35);
+
+    text-align: center;
+
+    display: table;
+}
+
+.slide-text-content {
+    display: table-cell;
+    vertical-align: middle;
+    padding: 20px;
+}
+
+.slide-text h1 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 48px;
+    color: #FFFFFF;
+    margin: 0 0 15px 0;
+
+    text-shadow: 2px 3px 8px rgba(0,0,0,0.35);
+}
+
+.slide-text p {
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 19px;
+    color: #FFFFFF;
+    margin: 0;
+
+    text-shadow: 1px 2px 5px rgba(0,0,0,0.4);
+}
+
+/* LEFT AND RIGHT BUTTONS */
+
+.slide-arrow {
+    position: absolute;
+    top: 50%;
+
+    z-index: 5;
+
+    width: 45px;
+    height: 45px;
+
+    margin-top: -22px;
+
+    background-color: rgba(255,255,255,0.75);
+    color: #75418F;
+
+    text-align: center;
+    line-height: 45px;
+
+    font-size: 28px;
+    font-weight: bold;
+
+    text-decoration: none;
+
+    border-radius: 50%;
+
+    transition: all 0.3s ease;
+}
+
+.slide-arrow:hover {
+    background-color: #A85ED5;
+    color: #FFFFFF;
+    transform: scale(1.12);
+}
+
+.slide-prev {
+    left: 25px;
+}
+
+.slide-next {
+    right: 25px;
+}
+
+/* SLIDE INDICATORS */
+
+.slide-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+
+    width: 100%;
+
+    text-align: center;
+
+    z-index: 5;
+}
+
+.slide-dot {
+    display: inline-block;
+
+    width: 11px;
+    height: 11px;
+
+    margin: 0 5px;
+
+    background-color: rgba(255,255,255,0.6);
+
+    border: 2px solid #FFFFFF;
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.slide-dot.active {
+    width: 28px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+}
+
+.slide-dot:hover {
+    background-color: #A85ED5;
+}
+
+/* ================================= */
+/* INTRODUCTION SECTION */
+/* ================================= */
+
+.introduction {
+    width: 88%;
+    height: 520px;
+    margin: 35px auto;
+    border-spacing: 25px;
+}
+
+.introduction td {
+    width: 50%;
+    text-align: center;
+    vertical-align: middle;
+    padding: 30px;
+}
+
+/* WELCOME TEXT BOX */
+
+.introduction td:first-child {
+    background: linear-gradient(
+        145deg,
+        #F8F0FC,
+        #E3C9F5
+    );
+
+    border: 2px solid #E3C9F5;
+    border-radius: 35px;
+
+    box-shadow: 0 8px 22px rgba(100,50,120,0.10);
+
+    transition: all 0.4s ease;
+}
+
+.introduction td:first-child:hover {
+    transform: translateY(-7px);
+    border-color: #B895D2;
+
+    box-shadow: 0 14px 28px rgba(100,50,120,0.18);
+}
+
+/* WELCOME HEADING */
+
+.introduction h1 {
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 48px;
+    line-height: 1.2;
+    color: #75418F;
+
+    transition: all 0.35s ease;
+}
+
+.introduction td:first-child:hover h1 {
+    color: #A85ED5;
+    transform: scale(1.03);
+}
+
+/* WELCOME PARAGRAPH */
+
+.introduction p {
+    font-family: "Glacial Indifference", Arial, sans-serif;
+    font-size: 22px;
+    line-height: 1.8;
+    color: #493452;
+}
+
+/* PROFILE PHOTO CONTAINER */
+
+.introduction td:last-child {
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* PROFILE PHOTO */
+
+.profile-photo {
+    width: 420px;
+    height: 420px;
+    max-width: 100%;
+    object-fit: cover;
+
+    border-radius: 30px;
+    border: 8px solid #DCC0EF;
+
+    box-shadow: 0 10px 25px rgba(80,40,100,0.18);
+
+    transition: all 0.45s ease;
+}
+
+.profile-photo:hover {
+    transform: scale(1.045) rotate(1deg);
+
+    border-color: #A85ED5;
+
+    box-shadow: 0 16px 32px rgba(104,57,128,0.25);
+}
+
+/* ================================= */
+/* FEATURED LINK TITLE */
+/* ================================= */
+
+.featured-title {
+    width: 100%;
+    margin-top: 35px;
+}
+
+.featured-title td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.featured-title h2 {
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 35px;
+    color: #75418F;
+
+    transition: all 0.3s ease;
+}
+
+.featured-title h2:hover {
+    color: #A85ED5;
+    transform: scale(1.05);
+}
+
+.featured-title hr {
+    border: 0;
+    border-top: 2px solid #DCC0EF;
+}
+
+/* ================================= */
+/* FEATURED LINK CARDS */
+/* ================================= */
+
+.featured-cards {
+    width: 94%;
+    margin: 10px auto 60px auto;
+    padding: 20px;
+    border-spacing: 20px;
+}
+
+.featured-cards td {
+    width: 33.33%;
+    height: 330px;
+
+    text-align: center;
+    vertical-align: middle;
+
+    background: linear-gradient(
+        145deg,
+        #F8F0FC,
+        #E3C9F5
+    );
+
+    border: 2px solid #E3C9F5;
+    border-radius: 28px;
+
+    padding: 25px;
+
+    box-shadow: 0 7px 18px rgba(80,40,100,0.10);
+
+    transition: all 0.4s ease;
+}
+
+/* CARD HOVER EFFECT */
+
+.featured-cards td:hover {
+    background: linear-gradient(
+        145deg,
+        #F1E2FA,
+        #DCC0EF
+    );
+
+    border-color: #A85ED5;
+
+    transform: translateY(-10px);
+
+    box-shadow: 0 15px 28px rgba(80,40,100,0.18);
+}
+
+/* CARD ICON */
+
+.card-icon {
+    font-size: 55px;
+    color: #A85ED5;
+
+    display: inline-block;
+
+    transition: all 0.4s ease;
+}
+
+.featured-cards td:hover .card-icon {
+    transform: translateY(-8px) scale(1.18) rotate(8deg);
+    color: #75418F;
+}
+
+/* CARD HEADING */
+
+.featured-cards h3 {
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 27px;
+    color: #75418F;
+
+    transition: all 0.3s ease;
+}
+
+.featured-cards td:hover h3 {
+    color: #A85ED5;
+    transform: scale(1.04);
+}
+
+/* CARD DESCRIPTION */
+
+.featured-cards p {
+    font-family: "Glacial Indifference", Arial, sans-serif;
+    font-size: 19px;
+    color: #493452;
+    line-height: 1.6;
+}
+
+/* ================================= */
+/* EXPLORE MORE BUTTON */
+/* ================================= */
+
+.card-button {
+    display: inline-block;
+
+    background-color: #A85ED5;
+    color: #FFFFFF;
+
+    text-decoration: none;
+
+    font-family: "Glacial Indifference", Arial, sans-serif;
+    font-size: 17px;
+
+    padding: 12px 25px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 4px 10px rgba(104,57,128,0.15);
+
+    transition: all 0.3s ease;
+}
+
+.card-button:hover {
+    background-color: #75418F;
+
+    color: #FFFFFF;
+
+    transform: translateY(-5px) scale(1.06);
+
+    box-shadow: 0 7px 15px rgba(104,57,128,0.25);
+}
+
+/* ================================= */
+/* BACK TO TOP BUTTON */
+/* ================================= */
+
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+
+    width: 42px;
+    height: 42px;
+
+    background-color: #A85ED5;
+    color: #FFFFFF;
+
+    text-align: center;
+    line-height: 42px;
+
+    font-family: Arial, sans-serif;
+    font-size: 23px;
+    font-weight: bold;
+
+    text-decoration: none;
+    border-radius: 25px;
+
+    box-shadow: 0 4px 12px rgba(104,57,128,0.25);
+
+    transition: all 0.3s ease;
+}
+
+#backToTop:hover {
+    width: 145px;
+    background-color: #21152A;
+    transform: translateY(-5px);
+    font-size: 15px;
+}
+
+#backToTop span {
+    display: none;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+#backToTop:hover span {
+    display: inline;
+}
+
+/* ================================= */
+/* FOOTER */
+/* ================================= */
+
+.footer {
+    width: 100%;
+    background-color: #E3C9F5;
+}
+
+.footer td {
+    text-align: center;
+    padding: 12px;
+
+    font-family: "Glacial Indifference", Arial, sans-serif;
+    font-size: 13px;
+    color: #333333;
+}
+
+/* ================================= */
+/* TABLET RESPONSIVE SETTINGS */
+/* ================================= */
+
+@media screen and (max-width: 900px) {
+
+    /* NAVIGATION */
+
+    .navigation td {
+        text-align: center;
+        padding: 12px;
+    }
+
+    .navigation a {
+        font-size: 15px;
+        padding: 10px 14px;
+    }
+
+    /* SLIDESHOW */
+
+    .banner {
+        height: 320px;
+    }
+
+    .slide-text h1 {
+        font-size: 40px;
+    }
+
+    /* INTRODUCTION */
+
+    .introduction {
+        width: 94%;
+        height: auto;
+        border-spacing: 15px;
+    }
+
+    .introduction td {
+        padding: 20px;
+    }
+
+    .introduction h1 {
+        font-size: 36px;
+    }
+
+    .introduction p {
+        font-size: 18px;
+    }
+
+    .profile-photo {
+        width: 300px;
+        height: 300px;
+    }
+
+    /* FEATURED CARDS */
+
+    .featured-cards {
+        width: 95%;
+        padding: 5px;
+        border-spacing: 10px;
+    }
+
+    .featured-cards td {
+        height: 280px;
+        padding: 15px;
+    }
+
+    .featured-cards h3 {
+        font-size: 22px;
+    }
+
+    .featured-cards p {
+        font-size: 16px;
+    }
+
+}
+
+/* ================================= */
+/* MOBILE RESPONSIVE SETTINGS */
+/* ================================= */
+
+@media screen and (max-width: 600px) {
+
+    /* GENERAL */
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* NAVIGATION */
+
+    .navigation {
+        width: 100%;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .navigation td {
+        text-align: center;
+        padding: 8px 5px;
+    }
+
+    .navigation a {
+        font-size: 13px;
+        padding: 9px 12px;
+        margin: 3px 2px;
+        border-radius: 20px;
+    }
+
+    /* SLIDESHOW */
+
+    .banner {
+        height: 260px;
+    }
+
+    .slide img {
+        object-fit: cover;
+    }
+
+    .slide-text-content {
+        padding: 15px 45px;
+    }
+
+    .slide-text h1 {
+        font-size: 29px;
+        line-height: 1.3;
+    }
+
+    .slide-text p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .slide-arrow {
+        width: 34px;
+        height: 34px;
+        line-height: 34px;
+        font-size: 19px;
+        margin-top: -17px;
+    }
+
+    .slide-prev {
+        left: 8px;
+    }
+
+    .slide-next {
+        right: 8px;
+    }
+
+    .slide-dots {
+        bottom: 12px;
+    }
+
+    .slide-dot {
+        width: 8px;
+        height: 8px;
+        margin: 0 3px;
+    }
+
+    .slide-dot.active {
+        width: 20px;
+    }
+
+    /* INTRODUCTION SECTION */
+
+    .introduction {
+        width: 90%;
+        height: auto;
+        margin: 30px auto;
+        border-spacing: 0;
+    }
+
+    .introduction tr {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .introduction td {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 22px;
+    }
+
+    .introduction td:first-child {
+        border-radius: 25px;
+    }
+
+    .introduction h1 {
+        font-size: 36px;
+    }
+
+    .introduction p {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+    .profile-photo {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        box-sizing: border-box;
+        border-width: 6px;
+        border-radius: 25px;
+    }
+
+    /* FEATURED TITLE */
+
+    .featured-title {
+        width: 95%;
+        margin-top: 25px;
+    }
+
+    .featured-title h2 {
+        font-size: 27px;
+    }
+
+    .featured-title td {
+        padding: 8px;
+    }
+
+    /* FEATURED CARDS */
+
+    .featured-cards {
+        width: 90%;
+        margin: 10px auto 40px auto;
+        padding: 0;
+        border-spacing: 0 18px;
+    }
+
+    .featured-cards tr {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .featured-cards td {
+        width: 100%;
+        height: auto;
+        min-height: 260px;
+        box-sizing: border-box;
+        padding: 25px 18px;
+        border-radius: 25px;
+    }
+
+    .card-icon {
+        font-size: 45px;
+    }
+
+    .featured-cards h3 {
+        font-size: 24px;
+    }
+
+    .featured-cards p {
+        font-size: 17px;
+    }
+
+    .card-button {
+        font-size: 15px;
+        padding: 11px 23px;
+    }
+
+    /* BACK TO TOP */
+
+    #backToTop {
+        bottom: 15px;
+        right: 15px;
+        width: 40px;
+        height: 40px;
+        line-height: 40px;
+        font-size: 20px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        width: 100%;
+    }
+
+    .footer td {
+        padding: 15px 12px;
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+}
+
+/* ================================= */
+/* SMALL MOBILE SETTINGS */
+/* ================================= */
+
+@media screen and (max-width: 380px) {
+
+    .navigation a {
+        font-size: 11px;
+        padding: 8px 9px;
+    }
+
+    .banner {
+        height: 220px;
+    }
+
+    .slide-text h1 {
+        font-size: 25px;
+    }
+
+    .slide-text p {
+        font-size: 12px;
+    }
+
+    .introduction h1 {
+        font-size: 30px;
+    }
+
+    .introduction p {
+        font-size: 15px;
+    }
+
+    .featured-title h2 {
+        font-size: 23px;
+    }
+
+}
+
+/* ================================= */
+/* END OF CSS */
+/* ================================= */
+
+</style>
+
+</head>
+
+<body id="top">
+
+<!-- ================================= -->
+<!-- NAVIGATION BAR -->
+<!-- ================================= -->
+
+<table class="navigation" border="0"
+cellpadding="0" cellspacing="0">
+
+<tr>
+
+<td>
+
+<a href="index.html" class="active">Home</a>
+
+<a href="aboutme.html">About Me</a>
+
+<a href="education.html">My Education</a>
+
+<a href="hobbies.html">Hobby and Interest</a>
+
+<a href="family.html">My Family</a>
+
+<a href="friends.html">My Friends</a>
+
+<a href="gallery.html">Gallery</a>
+
+</td>
+
+</tr>
+
+</table>
+
+<!-- ================================= -->
+<!-- PHOTO SLIDESHOW -->
+<!-- ================================= -->
+
+<div class="banner" id="photoSlideshow">
+
+<!-- SLIDE 1 -->
+
+<div class="slide active">
+
+<img src="image/slideshow.jpeg"
+alt="Welcome to My Personal Website" />
+
+<div class="slide-text">
+
+<div class="slide-text-content">
+
+<h1>Welcome to My World</h1>
+
+<p>
+A little space filled with everything about me.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- SLIDE 2 -->
+
+<div class="slide">
+
+<img src="image/slideshow2.jpeg"
+alt="More About Me" />
+
+<div class="slide-text">
+
+<div class="slide-text-content">
+
+<h1>More Than Just a Name</h1>
+
+<p>
+Discover my interests, passions and favourite things.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- SLIDE 3 -->
+
+<div class="slide">
+
+<img src="image/slideshow3.jpeg"
+alt="My Story and Memories" />
+
+<div class="slide-text">
+
+<div class="slide-text-content">
+
+<h1>Moments That Matter</h1>
+
+<p>
+Memories, people and stories worth keeping.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PREVIOUS BUTTON -->
+
+<a href="#"
+class="slide-arrow slide-prev"
+onclick="changeSlide(-1); return false;">
+
+&#10094;
+
+</a>
+
+<!-- NEXT BUTTON -->
+
+<a href="#"
+class="slide-arrow slide-next"
+onclick="changeSlide(1); return false;">
+
+&#10095;
+
+</a>
+
+<!-- SLIDE INDICATORS -->
+
+<div class="slide-dots">
+
+<span class="slide-dot active"
+onclick="showSlide(0);"></span>
+
+<span class="slide-dot"
+onclick="showSlide(1);"></span>
+
+<span class="slide-dot"
+onclick="showSlide(2);"></span>
+
+</div>
+
+</div>
+
+<!-- ================================= -->
+<!-- WELCOME / INTRODUCTION -->
+<!-- ================================= -->
+
+<table class="introduction" border="0"
+cellpadding="20" cellspacing="0">
+
+<tr>
+
+<td>
+
+<h1>
+Welcome to
+<br />
+My World
+</h1>
+
+<p>
+
+Hi I am Hilmi, and this is my
+<br />
+
+personal website !!
+
+<br />
+<br />
+
+Feel free to explore and learn
+<br />
+
+more about me.
+
+</p>
+
+</td>
+
+<!-- PROFILE PHOTO -->
+
+<td>
+
+<img class="profile-photo"
+src="image/me.png"
+alt="My Personal Photo" />
+
+</td>
+
+</tr>
+
+</table>
+
+<!-- ================================= -->
+<!-- FEATURED LINK TITLE -->
+<!-- ================================= -->
+
+<table class="featured-title" border="0"
+cellpadding="15" cellspacing="0">
+
+<tr>
+
+<td width="38%">
+
+<hr />
+
+</td>
+
+<td>
+
+<h2>Featured Link</h2>
+
+</td>
+
+<td width="38%">
+
+<hr />
+
+</td>
+
+</tr>
+
+</table>
+
+<!-- ================================= -->
+<!-- FEATURED LINK CARDS -->
+<!-- ================================= -->
+
+<table class="featured-cards" border="0"
+cellpadding="20" cellspacing="15">
+
+<tr>
+
+<!-- ABOUT ME -->
+
+<td>
+
+<div class="card-icon">
+&#9823;
+</div>
+
+<h3>About Me</h3>
+
+<p>Get to know about me !</p>
+
+<br />
+
+<a class="card-button" href="aboutme.html">
+Explore More
+</a>
+
+</td>
+
+<!-- MY FAMILY -->
+
+<td>
+
+<div class="card-icon">
+&#9827;
+</div>
+
+<h3>My Family</h3>
+
+<p>My Beloved One &#128156;</p>
+
+<br />
+
+<a class="card-button" href="family.html">
+Explore More
+</a>
+
+</td>
+
+<!-- MY HOBBIES -->
+
+<td>
+
+<div class="card-icon">
+&#9733;
+</div>
+
+<h3>My Hobbies</h3>
+
+<p>Things I Love &#128126;</p>
+
+<br />
+
+<a class="card-button" href="hobbies.html">
+Explore More
+</a>
+
+</td>
+
+</tr>
+
+</table>
+
+<!-- ================================= -->
+<!-- BACK TO TOP BUTTON -->
+<!-- ================================= -->
+
+<a href="#top" id="backToTop"
+title="Back to Top">
+
+&#8593;
+<span>Back to Top</span>
+
+</a>
+
+<!-- ================================= -->
+<!-- FOOTER -->
+<!-- ================================= -->
+
+<table class="footer" border="0"
+cellpadding="12" cellspacing="0">
+
+<tr>
+
+<td>
+
+For educational purposes only as part of IML254.
+&nbsp; | &nbsp;
+Best viewed using Google Chrome, Firefox or Microsoft Edge.
+&nbsp; | &nbsp;
+Resolution: 1366 x 768
+&nbsp; | &nbsp;
+Last Updated: 28 November 2026
+&nbsp; | &nbsp;
+Copyright &#169; 2026 Hilmi.
+
+</td>
+
+</tr>
+
+</table>
+
+<!-- ================================= -->
+<!-- JAVASCRIPT -->
+<!-- ================================= -->
+
+<script type="text/javascript">
+//<![CDATA[
+
+var currentSlide = 0;
+var slideTimer;
+
+function showSlide(number) {
+
+    var slides = document.getElementsByClassName("slide");
+    var dots = document.getElementsByClassName("slide-dot");
+
+    if (number >= slides.length) {
+        currentSlide = 0;
+    } else if (number < 0) {
+        currentSlide = slides.length - 1;
+    } else {
+        currentSlide = number;
+    }
+
+    for (var i = 0; i < slides.length; i++) {
+
+        slides[i].className = "slide";
+        dots[i].className = "slide-dot";
+
+    }
+
+    slides[currentSlide].className = "slide active";
+    dots[currentSlide].className = "slide-dot active";
+
+}
+
+function changeSlide(direction) {
+
+    showSlide(currentSlide + direction);
+
+    resetSlideTimer();
+
+}
+
+function autoSlide() {
+
+    showSlide(currentSlide + 1);
+
+}
+
+function resetSlideTimer() {
+
+    clearInterval(slideTimer);
+
+    slideTimer = setInterval(autoSlide, 4000);
+
+}
+
+slideTimer = setInterval(autoSlide, 4000);
+
+
+/* BACK TO TOP */
+
+window.onscroll = function() {
+
+    showBackToTop();
+
+};
+
+function showBackToTop() {
+
+    var button = document.getElementById("backToTop");
+
+    if (document.documentElement.scrollTop > 200 ||
+        document.body.scrollTop > 200) {
+
+        button.style.display = "block";
+
+    } else {
+
+        button.style.display = "none";
+
+    }
+
+}
+
+//]]>
+
+</script>
+
+</body>
+
+</html>
