@@ -1,0 +1,1132 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+
+<title>My Personal Website - Hobby and Interest</title>
+
+<meta http-equiv="Content-Type"
+content="text/html; charset=UTF-8" />
+
+<style type="text/css">
+
+/* GENERAL SETTINGS */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFFFFF;
+    color: #21152A;
+    font-family: "Glacial Indifference", Arial, sans-serif;
+}
+
+/* NAVIGATION BAR */
+
+.navigation {
+    width: 100%;
+    height: 120px;
+    padding: 15px 0;
+}
+
+.navigation td {
+    text-align: right;
+    vertical-align: middle;
+    padding: 15px 25px;
+}
+
+.navigation a {
+    display: inline-block;
+    background-color: #B895D2;
+    color: #21152A;
+    text-decoration: none;
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 17px;
+    padding: 12px 18px;
+    margin: 4px;
+    border-radius: 25px;
+}
+
+.navigation a:hover {
+    background-color: #A85ED5;
+    color: #FFFFFF;
+}
+
+.navigation .active {
+    background-color: #A85ED5;
+    color: #FFFFFF;
+}
+
+/* BANNER */
+
+.banner {
+    width: 100%;
+    height: 280px;
+    background-color: #B895D2;
+}
+
+.banner td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* HOBBY INTRODUCTION */
+
+.hobby-intro {
+    width: 82%;
+    margin: 55px auto 25px auto;
+}
+
+.hobby-intro h2 {
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 35px;
+}
+
+/* FLIP CARD INSTRUCTION */
+
+.flip-instruction {
+    width: fit-content;
+    margin: 20px auto 25px auto;
+    padding: 13px 30px;
+    background: linear-gradient(135deg, #B16CE5, #C78AE8);
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(177,108,229,0.25);
+}
+
+/* HOBBY TABLE */
+
+.hobby-table {
+    width: 86%;
+    margin: 0 auto 80px auto;
+    border-collapse: separate;
+    border-spacing: 25px 25px;
+    table-layout: fixed;
+}
+
+.hobby-card {
+    width: 33.33%;
+    padding: 0;
+    background: none;
+    vertical-align: middle;
+}
+
+/* FLIP CARD */
+
+.flip-card {
+    width: 100%;
+    height: 205px;
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+.flip-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.flip-card.flipped .flip-inner {
+    transform: rotateY(180deg);
+}
+
+/* FRONT AND BACK */
+
+.flip-front,
+.flip-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 28px;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* FRONT DESIGN */
+
+.flip-front {
+    background: linear-gradient(
+        145deg,
+        #E9C5F0,
+        #DDA9E9,
+        #D3A0E5
+    );
+
+    border: 2px solid #F5E5FA;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    box-shadow:
+        0 8px 20px rgba(104,57,128,0.12),
+        inset 0 1px 5px rgba(255,255,255,0.45);
+
+    transition: all 0.35s ease;
+}
+
+.flip-card:hover .flip-front {
+    background: linear-gradient(
+        145deg,
+        #EED3F5,
+        #DCA5EB,
+        #C994E4
+    );
+
+    box-shadow:
+        0 12px 25px rgba(104,57,128,0.22),
+        inset 0 1px 5px rgba(255,255,255,0.5);
+}
+
+/* HOBBY TITLE */
+
+.flip-front h3 {
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 25px;
+    color: #21152A;
+    margin: 0 0 22px 0;
+}
+
+.flip-front h3:after {
+    content: "";
+    display: block;
+    width: 42px;
+    height: 3px;
+    background-color: #A85ED5;
+    border-radius: 5px;
+    margin: 10px auto 0 auto;
+}
+
+/* HOBBY DESCRIPTION */
+
+.flip-front p {
+    font-family: "Glacial Indifference", Arial, sans-serif;
+    font-size: 19px;
+    line-height: 1.6;
+    color: #493451;
+    margin: 0;
+}
+
+/* BACK SIDE */
+
+.flip-back {
+    background-color: #DDA9E9;
+    transform: rotateY(180deg);
+    border: 3px solid #F5E5FA;
+    box-shadow: 0 8px 20px rgba(104,57,128,0.15);
+}
+
+.flip-back img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+/* UNIQUE SECTION TITLE */
+
+.unique-title {
+    width: 86%;
+    margin: 60px auto 40px auto;
+}
+
+.unique-title td {
+    text-align: center;
+}
+
+.unique-title h2 {
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 40px;
+    margin: 30px 0;
+}
+
+.unique-title hr {
+    border: 0;
+    border-top: 2px solid #B895D2;
+}
+
+/* ================================= */
+/* FAVOURITE THINGS LAYOUT */
+/* ================================= */
+
+.favourite-layout {
+    width: 86%;
+    height: 480px;
+    margin: 35px auto 80px auto;
+    position: relative;
+}
+
+/* GENERAL FAVOURITE BOX */
+
+.favourite-card {
+    position: absolute;
+
+    background: linear-gradient(
+        145deg,
+        #E4B9ED,
+        #DDA9E9,
+        #D7A0E2
+    );
+
+    border: 2px solid #F5E5FA;
+    border-radius: 35px;
+    box-sizing: border-box;
+    overflow: hidden;
+
+    padding: 10px 30px;
+    text-align: left;
+
+    box-shadow: 0 8px 20px rgba(104,57,128,0.13);
+}
+
+.favourite-card h3 {
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 22px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+/* ================================= */
+/* FAVOURITE FOOD */
+/* ================================= */
+
+.food-card {
+    left: 0;
+    top: 0;
+    width: 35%;
+    height: 180px;
+    padding: 10px 12px;
+}
+
+.food-card h3 {
+    margin-left: 10px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.food-images {
+    width: 100%;
+    height: 105px;
+    display: flex;
+    gap: 10px;
+}
+
+.food-images a {
+    display: block;
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+}
+
+.food-images img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #F5E5FA;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.food-images img:hover {
+    transform: scale(1.04);
+}
+
+/* ================================= */
+/* FAVOURITE MOVIES */
+/* ================================= */
+
+.movies-card {
+    left: 0;
+    top: 228px;
+    width: 35%;
+    height: 250px;
+    padding: 10px 12px;
+}
+
+.movies-card h3 {
+    margin-top: 12px;
+    margin-bottom: 12px;
+    margin-left: 5px;
+}
+
+.movie-video {
+    display: block;
+    width: 100%;
+    height: 180px;
+    border: 3px solid #F5E5FA;
+    border-radius: 18px;
+    box-sizing: border-box;
+    background-color: #21152A;
+}
+
+/* ================================= */
+/* FAVOURITE QUOTES */
+/* ================================= */
+
+.quotes-card {
+    left: 38%;
+    top: 13px;
+    width: 26%;
+    height: 467px;
+    padding: 10px 12px;
+}
+
+.quotes-card h3 {
+    margin-left: 15px;
+    margin-top: 12px;
+    margin-bottom: 25px;
+}
+
+.quote-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.quote-box {
+    width: 100%;
+    min-height: 103px;
+    padding: 15px;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        145deg,
+        #F0DDF7,
+        #E3C9F5
+    );
+
+    border: 1px solid #F8EDFC;
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    box-shadow: 0 4px 10px rgba(104,57,128,0.08);
+}
+
+.quote-box p {
+    font-family: "Glacial Indifference", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+    color: #21152A;
+    margin: 0;
+}
+
+/* ================================= */
+/* FAVOURITE BOOK */
+/* ================================= */
+
+.book-card {
+    left: 68%;
+    top: 0;
+    width: 14%;
+    height: 190px;
+    padding: 10px;
+    text-align: center;
+}
+
+/* FAVOURITE THING */
+
+.thing-card {
+    left: 86%;
+    top: 0;
+    width: 14%;
+    height: 190px;
+    padding: 10px;
+    text-align: center;
+}
+
+/* BOOK AND THING TITLES */
+
+.book-card h3,
+.thing-card h3 {
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 19px;
+}
+
+/* BOOK AND THING IMAGES */
+
+.book-card .favourite-image,
+.thing-card .favourite-image {
+    width: 88%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #F5E5FA;
+    display: block;
+    margin: 0 auto;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+/* ================================= */
+/* FAVOURITE PLACE */
+/* ================================= */
+
+.place-card {
+    left: 68%;
+    top: 228px;
+    width: 32%;
+    height: 260px;
+    padding: 10px 12px;
+}
+
+.place-card h3 {
+    margin-top: 12px;
+    margin-bottom: 18px;
+    margin-left: 12px;
+}
+
+.place-images {
+    width: 100%;
+    height: 162px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.place-images a {
+    display: block;
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+}
+
+.place-images img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #F5E5FA;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.place-images img:hover {
+    transform: scale(1.04);
+}
+
+/* ================================= */
+/* IMAGE INSTRUCTION */
+/* ================================= */
+
+.image-instruction {
+    width: fit-content;
+    margin: 0 auto 20px auto;
+    padding: 10px 25px;
+
+    background: linear-gradient(
+        135deg,
+        #B16CE5,
+        #C78AE8
+    );
+
+    color: #FFFFFF;
+    border-radius: 25px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(177,108,229,0.2);
+}
+
+/* ================================= */
+/* IMAGE LIGHTBOX */
+/* ================================= */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(25,15,35,0.92);
+    text-align: center;
+}
+
+.lightbox:target {
+    display: block;
+}
+
+.lightbox img {
+    max-width: 85%;
+    max-height: 85%;
+    margin-top: 4%;
+    border: 5px solid #F5E5FA;
+    border-radius: 15px;
+    object-fit: contain;
+}
+
+.lightbox .close {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: #FFFFFF;
+    font-size: 40px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* ================================= */
+/* BACK TO TOP BUTTON */
+/* ================================= */
+
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+
+    width: 42px;
+    height: 42px;
+
+    background-color: #A85ED5;
+    color: #FFFFFF;
+
+    text-align: center;
+    line-height: 42px;
+
+    font-family: Arial, sans-serif;
+    font-size: 23px;
+    font-weight: bold;
+
+    text-decoration: none;
+    border-radius: 25px;
+
+    box-shadow: 0 4px 12px rgba(104,57,128,0.25);
+
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+#backToTop:hover {
+    width: 145px;
+    background-color: #21152A;
+    transform: translateY(-5px);
+    font-size: 15px;
+}
+
+/* BACK TO TOP TEXT */
+
+#backToTop span {
+    display: none;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+#backToTop:hover span {
+    display: inline;
+}
+
+/* ================================= */
+/* FOOTER */
+/* ================================= */
+
+.footer {
+    width: 100%;
+    background-color: #E3C9F5;
+}
+
+.footer td {
+    text-align: center;
+    padding: 12px;
+    font-family: "Glacial Indifference", Arial, sans-serif;
+    font-size: 13px;
+    color: #333333;
+}
+
+</style>
+
+</head>
+
+<body id="top">
+
+<!-- NAVIGATION BAR -->
+
+<table class="navigation" border="0"
+cellpadding="0" cellspacing="0">
+
+<tr>
+<td>
+
+<a href="index.html">Home</a>
+<a href="aboutme.html">About Me</a>
+<a href="education.html">My Education</a>
+<a href="hobbies.html" class="active">Hobby and Interest</a>
+<a href="family.html">My Family</a>
+<a href="friends.html">My Friends</a>
+<a href="gallery.html">Gallery</a>
+
+</td>
+</tr>
+
+</table>
+
+<!-- BANNER -->
+
+<table class="banner" border="0"
+cellpadding="0" cellspacing="0">
+
+<tr>
+<td>
+
+<img src="banner/hobby.png"
+alt="Hobby Banner" />
+
+</td>
+</tr>
+
+</table>
+
+<!-- HOBBY INTRODUCTION -->
+
+<table class="hobby-intro" border="0"
+cellpadding="10" cellspacing="0">
+
+<tr>
+<td>
+
+<h2>A little glimpse of what I love !</h2>
+
+</td>
+</tr>
+
+</table>
+
+<!-- FLIP CARD INSTRUCTION -->
+
+<div class="flip-instruction">
+Click any box to view the picture!
+</div>
+
+<!-- HOBBY CARDS -->
+
+<table class="hobby-table" border="0"
+cellpadding="15" cellspacing="0">
+
+<tr>
+
+<td class="hobby-card">
+
+<div class="flip-card" onclick="flipCard(this)">
+<div class="flip-inner">
+
+<div class="flip-front">
+<h3>Gaming</h3>
+<p>Genshin, Roblox and<br />FiveM</p>
+</div>
+
+<div class="flip-back">
+<img src="image/hobby1.jpeg" alt="Gaming Hobby" />
+</div>
+
+</div>
+</div>
+
+</td>
+
+<td class="hobby-card">
+
+<div class="flip-card" onclick="flipCard(this)">
+<div class="flip-inner">
+
+<div class="flip-front">
+<h3>Music</h3>
+<p>Justin Bieber, Chase<br />Atlantic and more !</p>
+</div>
+
+<div class="flip-back">
+<img src="image/hobby2.jpeg" alt="Music Hobby" />
+</div>
+
+</div>
+</div>
+
+</td>
+
+<td class="hobby-card">
+
+<div class="flip-card" onclick="flipCard(this)">
+<div class="flip-inner">
+
+<div class="flip-front">
+<h3>Photography</h3>
+<p>Capturing Moments</p>
+</div>
+
+<div class="flip-back">
+<img src="image/hobby3.jpeg" alt="Photography Hobby" />
+</div>
+
+</div>
+</div>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td class="hobby-card">
+
+<div class="flip-card" onclick="flipCard(this)">
+<div class="flip-inner">
+
+<div class="flip-front">
+<h3>Travel</h3>
+<p>Explore the World</p>
+</div>
+
+<div class="flip-back">
+<img src="image/hobby4.jpeg" alt="Travel Hobby" />
+</div>
+
+</div>
+</div>
+
+</td>
+
+<td class="hobby-card">
+
+<div class="flip-card" onclick="flipCard(this)">
+<div class="flip-inner">
+
+<div class="flip-front">
+<h3>Creative Design</h3>
+<p>Designing and Editing</p>
+</div>
+
+<div class="flip-back">
+<img src="image/hobby5.jpeg" alt="Creative Design Hobby" />
+</div>
+
+</div>
+</div>
+
+</td>
+
+<td class="hobby-card">
+
+<div class="flip-card" onclick="flipCard(this)">
+<div class="flip-inner">
+
+<div class="flip-front">
+<h3>Reading and Learning</h3>
+<p>Discovering New<br />Things</p>
+</div>
+
+<div class="flip-back">
+<img src="image/hobby6.jpeg" alt="Reading and Learning Hobby" />
+</div>
+
+</div>
+</div>
+
+</td>
+
+</tr>
+
+</table>
+
+<!-- WHAT MAKES ME UNIQUE -->
+
+<table class="unique-title" border="0"
+cellpadding="15" cellspacing="0">
+
+<tr>
+<td>
+
+<hr />
+
+<h2>Here What Sets Me Apart and Makes Me Unique</h2>
+
+<hr />
+
+</td>
+</tr>
+
+</table>
+
+<!-- IMAGE INSTRUCTION -->
+
+<div class="image-instruction">
+Tap any picture to see the full image!
+</div>
+
+<!-- FAVOURITE THINGS -->
+
+<div class="favourite-layout">
+
+<!-- FAVOURITE FOOD -->
+
+<div class="favourite-card food-card">
+
+<h3>Favourite Food</h3>
+
+<div class="food-images">
+
+<a href="#food1">
+<img src="image/takoyaki.jpeg" alt="Favourite Food 1" />
+</a>
+
+<a href="#food2">
+<img src="image/nasipedas.jpeg" alt="Favourite Food 2" />
+</a>
+
+<a href="#food3">
+<img src="image/mikari.jpeg" alt="Favourite Food 3" />
+</a>
+
+</div>
+
+</div>
+
+<!-- FAVOURITE MOVIE -->
+
+<div class="favourite-card movies-card">
+
+<h3>Favourite Movie</h3>
+
+<iframe class="movie-video"
+src="https://www.youtube.com/embed/Wb8Tq_HD4E8?si=Xd2yAB5MbWmIS96g"
+title="My Favourite Movies"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+referrerpolicy="strict-origin-when-cross-origin"
+allowfullscreen="allowfullscreen">
+
+</iframe>
+
+</div>
+
+<!-- FAVOURITE QUOTES -->
+
+<div class="favourite-card quotes-card">
+
+<h3>Favourite Quotes</h3>
+
+<div class="quote-list">
+
+<div class="quote-box">
+<p>"Every little thing has its own beauty."</p>
+</div>
+
+<div class="quote-box">
+<p>"Learn to accept than expect."</p>
+</div>
+
+<div class="quote-box">
+<p>"Live the life you love, love the life you live."</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- FAVOURITE BOOK -->
+
+<div class="favourite-card book-card">
+
+<h3>Favourite Book</h3>
+
+<a href="#book1">
+<img class="favourite-image"
+src="image/buku.jpeg"
+alt="My Favourite Book" />
+</a>
+
+</div>
+
+<!-- FAVOURITE THING -->
+
+<div class="favourite-card thing-card">
+
+<h3>Favourite Thing</h3>
+
+<a href="#thing1">
+<img class="favourite-image"
+src="image/hirono.jpeg"
+alt="My Favourite Thing" />
+</a>
+
+</div>
+
+<!-- FAVOURITE PLACE -->
+
+<div class="favourite-card place-card">
+
+<h3>Favourite Place</h3>
+
+<div class="place-images">
+
+<a href="#place1">
+<img src="image/sunset.jpeg" alt="Favourite Place 1" />
+</a>
+
+<a href="#place2">
+<img src="image/airterjun.jpeg" alt="Favourite Place 2" />
+</a>
+
+<a href="#place3">
+<img src="image/bookstore.jpeg" alt="Favourite Place 3" />
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- FULL SIZE IMAGE LIGHTBOXES -->
+
+<div id="food1" class="lightbox">
+<a href="#" class="close">X</a>
+<img src="image/takoyaki.jpeg" alt="Takoyaki" />
+</div>
+
+<div id="food2" class="lightbox">
+<a href="#" class="close">X</a>
+<img src="image/nasipedas.jpeg" alt="Nasi Pedas" />
+</div>
+
+<div id="food3" class="lightbox">
+<a href="#" class="close">X</a>
+<img src="image/mikari.jpeg" alt="Mee Kari" />
+</div>
+
+<div id="book1" class="lightbox">
+<a href="#" class="close">X</a>
+<img src="image/buku.jpeg" alt="Favourite Book" />
+</div>
+
+<div id="thing1" class="lightbox">
+<a href="#" class="close">X</a>
+<img src="image/hirono.jpeg" alt="Favourite Thing" />
+</div>
+
+<div id="place1" class="lightbox">
+<a href="#" class="close">X</a>
+<img src="image/sunset.jpeg" alt="Sunset" />
+</div>
+
+<div id="place2" class="lightbox">
+<a href="#" class="close">X</a>
+<img src="image/airterjun.jpeg" alt="Waterfall" />
+</div>
+
+<div id="place3" class="lightbox">
+<a href="#" class="close">X</a>
+<img src="image/bookstore.jpeg" alt="Bookstore" />
+</div>
+
+<!-- BACK TO TOP BUTTON -->
+
+<a href="#top" id="backToTop"
+title="Back to Top">
+
+&#8593;
+<span>Back to Top</span>
+
+</a>
+
+<!-- FOOTER -->
+
+<table class="footer" border="0"
+cellpadding="12" cellspacing="0">
+
+<tr>
+<td>
+
+For educational purposes only as part of IML254.
+&nbsp; | &nbsp;
+Best viewed using Google Chrome, Firefox or Microsoft Edge.
+&nbsp; | &nbsp;
+Resolution: 1366 x 768
+&nbsp; | &nbsp;
+Last Updated: 28 November 2026
+&nbsp; | &nbsp;
+Copyright &#169; 2026 Hilmi.
+
+</td>
+</tr>
+
+</table>
+
+<!-- FLIP CARD AND BACK TO TOP JAVASCRIPT -->
+
+<script type="text/javascript">
+//<![CDATA[
+
+function flipCard(card) {
+
+    card.classList.toggle("flipped");
+
+}
+
+/* BACK TO TOP BUTTON */
+
+window.onscroll = function() {
+
+    showBackToTop();
+
+};
+
+function showBackToTop() {
+
+    var button = document.getElementById("backToTop");
+
+    if (document.documentElement.scrollTop > 200 ||
+        document.body.scrollTop > 200) {
+
+        button.style.display = "block";
+
+    } else {
+
+        button.style.display = "none";
+
+    }
+
+}
+
+//]]>
+
+</script>
+
+</body>
+
+</html>

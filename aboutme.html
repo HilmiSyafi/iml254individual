@@ -1,0 +1,697 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+
+<title>My Personal Website - About Me</title>
+
+<meta http-equiv="Content-Type"
+content="text/html; charset=UTF-8" />
+
+<style type="text/css">
+
+/* GENERAL SETTINGS */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFFFFF;
+    color: #21152A;
+    font-family: "Glacial Indifference", Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+table {
+    border-collapse: separate;
+}
+
+/* NAVIGATION BAR - STANDARDIZED */
+
+.navigation {
+    width: 100%;
+    height: 120px;
+    padding: 15px 0;
+}
+
+.navigation td {
+    text-align: right;
+    vertical-align: middle;
+    padding: 15px 25px;
+}
+
+.navigation a {
+    display: inline-block;
+    background-color: #B895D2;
+    color: #21152A;
+    text-decoration: none;
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 17px;
+    padding: 12px 18px;
+    margin: 4px;
+    border-radius: 25px;
+}
+
+.navigation a:hover {
+    background-color: #A85ED5;
+    color: #FFFFFF;
+}
+
+.navigation .active {
+    background-color: #A85ED5;
+    color: #FFFFFF;
+}
+
+/* BANNER - STANDARDIZED */
+
+.banner {
+    width: 100%;
+    height: 280px;
+    background-color: #B895D2;
+}
+
+.banner td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.banner h1 {
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 45px;
+    margin: 0;
+}
+
+/* INTRODUCTION SECTION */
+
+.introduction {
+    width: 90%;
+    margin: 55px auto;
+}
+
+.introduction td {
+    width: 50%;
+    padding: 30px;
+    vertical-align: middle;
+}
+
+.video-box {
+    width: 100%;
+    height: 443px;
+    background-color: #DDA9E9;
+    border-radius: 35px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.video-box p {
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 22px;
+    color: #21152A;
+}
+
+.introduction h2 {
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 35px;
+}
+
+.introduction p {
+    font-family: "Glacial Indifference", Arial, sans-serif;
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+/* SECTION TITLE */
+
+.section-title {
+    width: 90%;
+    margin: 60px auto 35px auto;
+}
+
+.section-title td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.section-title h2 {
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 35px;
+}
+
+.section-title hr {
+    border: 0;
+    border-top: 1px solid #A85ED5;
+}
+
+/* ================================= */
+/* PERSONAL FACTS - ANIMATED DESIGN */
+/* ================================= */
+
+.facts-layout {
+    width: 92%;
+    margin: 10px auto 70px auto;
+    border-collapse: separate;
+    border-spacing: 20px 0;
+}
+
+.facts-layout td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 13px;
+}
+
+/* TABLE CELLS */
+
+.facts-table td {
+    border: 1px solid #E8C9F0;
+    padding: 25px 20px;
+    height: 45px;
+    box-sizing: border-box;
+    transition: all 0.35s ease;
+}
+
+/* LEFT LABEL */
+
+.fact-label {
+    width: 38%;
+
+    background: linear-gradient(
+        135deg,
+        #DDA9E9,
+        #C995DE
+    );
+
+    color: #21152A;
+
+    font-family: "Berthold Block", Georgia, serif;
+    font-size: 17px;
+
+    border-radius: 15px 0 0 15px;
+
+    border-right: none !important;
+}
+
+/* RIGHT DETAILS */
+
+.fact-details {
+    background-color: #FFFFFF;
+
+    font-family: "Glacial Indifference", Arial, sans-serif;
+    font-size: 17px;
+
+    color: #493451;
+
+    border-radius: 0 15px 15px 0;
+}
+
+/* SOFT SHADOW */
+
+.facts-table tr td {
+    box-shadow: 0 5px 14px rgba(104,57,128,0.08);
+}
+
+/* FADE-IN ANIMATION */
+
+@keyframes factsFadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* EACH ROW APPEARS ONE BY ONE */
+
+.facts-table tr td {
+    animation: factsFadeIn 0.7s ease both;
+}
+
+.facts-table tr:nth-child(1) td {
+    animation-delay: 0.1s;
+}
+
+.facts-table tr:nth-child(2) td {
+    animation-delay: 0.25s;
+}
+
+.facts-table tr:nth-child(3) td {
+    animation-delay: 0.4s;
+}
+
+.facts-table tr:nth-child(4) td {
+    animation-delay: 0.55s;
+}
+
+/* HOVER LIFT EFFECT */
+
+.facts-table tr:hover td {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 9px 20px rgba(104,57,128,0.18);
+}
+
+/* LABEL HOVER COLOUR */
+
+.facts-table tr:hover .fact-label {
+
+    background: linear-gradient(
+        135deg,
+        #D3A0E5,
+        #B895D2
+    );
+
+}
+
+/* DETAILS HOVER COLOUR */
+
+.facts-table tr:hover .fact-details {
+    background-color: #FCF7FE;
+}
+
+/* ================================= */
+/* BACK TO TOP BUTTON */
+/* ================================= */
+
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+
+    width: 42px;
+    height: 42px;
+
+    background-color: #A85ED5;
+    color: #FFFFFF;
+
+    text-align: center;
+    line-height: 42px;
+
+    font-family: Arial, sans-serif;
+    font-size: 23px;
+    font-weight: bold;
+
+    text-decoration: none;
+    border-radius: 25px;
+
+    box-shadow: 0 4px 12px rgba(104,57,128,0.25);
+
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+#backToTop:hover {
+    width: 145px;
+    background-color: #21152A;
+    transform: translateY(-5px);
+    font-size: 15px;
+}
+
+/* BACK TO TOP TEXT */
+
+#backToTop span {
+    display: none;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+#backToTop:hover span {
+    display: inline;
+}
+
+/* FOOTER - STANDARDIZED */
+
+.footer {
+    width: 100%;
+    background-color: #E3C9F5;
+}
+
+.footer td {
+    text-align: center;
+    padding: 12px;
+    font-family: "Glacial Indifference", Arial, sans-serif;
+    font-size: 13px;
+    color: #333333;
+}
+
+</style>
+
+</head>
+
+
+<body id="top">
+
+<!-- NAVIGATION BAR -->
+
+<table class="navigation" border="0"
+cellpadding="0" cellspacing="0">
+
+<tr>
+
+<td>
+
+<a href="index.html">Home</a>
+
+<a href="aboutme.html" class="active">About Me</a>
+
+<a href="education.html">My Education</a>
+
+<a href="hobbies.html">Hobby and Interest</a>
+
+<a href="family.html">My Family</a>
+
+<a href="friends.html">My Friends</a>
+
+<a href="gallery.html">Gallery</a>
+
+</td>
+
+</tr>
+
+</table>
+
+
+<!-- BANNER -->
+
+<table class="banner" border="0"
+cellpadding="0" cellspacing="0">
+
+<tr>
+
+<td>
+
+<img src="banner/aboutme.png"
+alt="About Me Banner" />
+
+</td>
+
+</tr>
+
+</table>
+
+
+<!-- DETAILS ABOUT MYSELF -->
+
+<table class="introduction" border="0"
+cellpadding="15" cellspacing="15">
+
+<tr>
+
+<!-- VIDEO SECTION -->
+
+<td>
+
+<table class="video-box" border="0"
+cellpadding="10" cellspacing="0">
+
+<tr>
+
+<td align="center" valign="middle">
+
+<p>VIDEO</p>
+
+</td>
+
+</tr>
+
+</table>
+
+</td>
+
+
+<!-- ABOUT MYSELF DESCRIPTION -->
+
+<td>
+
+<h2>Details About Myself</h2>
+
+<br />
+
+<p>
+
+Hi I am Hilmi, a student who loves learning,
+gaming and exploring new things.
+
+This website is a little space where I share
+more about myself.
+
+</p>
+
+</td>
+
+</tr>
+
+</table>
+
+
+<!-- PERSONAL FACTS TITLE -->
+
+<table class="section-title" border="0"
+cellpadding="15" cellspacing="0">
+
+<tr>
+
+<td width="35%">
+
+<hr />
+
+</td>
+
+<td>
+
+<h2>Personal Facts</h2>
+
+</td>
+
+<td width="35%">
+
+<hr />
+
+</td>
+
+</tr>
+
+</table>
+
+
+<!-- PERSONAL FACTS TABLES -->
+
+<table class="facts-layout" border="0"
+cellpadding="10" cellspacing="15">
+
+<tr>
+
+<!-- LEFT PERSONAL FACTS -->
+
+<td width="50%">
+
+<table class="facts-table" border="0"
+cellpadding="10" cellspacing="0">
+
+<tr>
+
+<td class="fact-label">
+Name
+</td>
+
+<td class="fact-details">
+Muhammad Hilmi Syafi Bin Nor Mohd Shah
+</td>
+
+</tr>
+
+<tr>
+
+<td class="fact-label">
+Age
+</td>
+
+<td class="fact-details">
+20
+</td>
+
+</tr>
+
+<tr>
+
+<td class="fact-label">
+Birthday
+</td>
+
+<td class="fact-details">
+1/11/2006
+</td>
+
+</tr>
+
+<tr>
+
+<td class="fact-label">
+Birthplace
+</td>
+
+<td class="fact-details">
+Hospital serdang
+</td>
+
+</tr>
+
+</table>
+
+</td>
+
+
+<!-- RIGHT PERSONAL FACTS -->
+
+<td width="50%">
+
+<table class="facts-table" border="0"
+cellpadding="10" cellspacing="0">
+
+<tr>
+
+<td class="fact-label">
+Nickname
+</td>
+
+<td class="fact-details">
+Syaff
+</td>
+
+</tr>
+
+<tr>
+
+<td class="fact-label">
+Nationality
+</td>
+
+<td class="fact-details">
+Malaysian
+</td>
+
+</tr>
+
+<tr>
+
+<td class="fact-label">
+Favourite Colour
+</td>
+
+<td class="fact-details">
+Purple
+</td>
+
+</tr>
+
+<tr>
+
+<td class="fact-label">
+Personality
+</td>
+
+<td class="fact-details">
+Introvert
+</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+
+<!-- BACK TO TOP BUTTON -->
+
+<a href="#top" id="backToTop"
+title="Back to Top">
+
+&#8593;
+<span>Back to Top</span>
+
+</a>
+
+
+<!-- FOOTER -->
+
+<table class="footer" border="0"
+cellpadding="12" cellspacing="0">
+
+<tr>
+
+<td>
+
+For educational purposes only as part of IML254.
+&nbsp; | &nbsp;
+Best viewed using Google Chrome, Firefox or Microsoft Edge.
+&nbsp; | &nbsp;
+Resolution: 1366 x 768
+&nbsp; | &nbsp;
+Last Updated: 28 November 2026
+&nbsp; | &nbsp;
+Copyright &#169; 2026 Hilmi.
+
+</td>
+
+</tr>
+
+</table>
+
+
+<!-- BACK TO TOP JAVASCRIPT -->
+
+<script type="text/javascript">
+//<![CDATA[
+
+window.onscroll = function() {
+
+    showBackToTop();
+
+};
+
+function showBackToTop() {
+
+    var button = document.getElementById("backToTop");
+
+    if (document.documentElement.scrollTop > 200 ||
+        document.body.scrollTop > 200) {
+
+        button.style.display = "block";
+
+    } else {
+
+        button.style.display = "none";
+
+    }
+
+}
+
+//]]>
+
+</script>
+
+
+</body>
+
+</html>
